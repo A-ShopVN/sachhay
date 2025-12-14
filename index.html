@@ -10,6 +10,7 @@
 <title>Document</title>
 <style>
   body {
+    user-select:none;
     font-family: "Poppin", sans-serif;
     background-color: #ffffff;
     height: 100vh;
@@ -17,6 +18,9 @@
     align-items: center;
     justify-content: center;
   }
+  body::-webkit-scrollbar {
+  display: none;
+}
   .book {
     width: 350px;
     height: 450px;
@@ -368,3 +372,4 @@ p {
   </div>
 </body>
 </html>
+
